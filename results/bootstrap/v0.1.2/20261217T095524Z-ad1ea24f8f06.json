@@ -1,0 +1,1807 @@
+{
+  "schema_version": 1,
+  "track": "bootstrap",
+  "run_id": "ad1ea24f8f06",
+  "citable": false,
+  "citable_reason": "bootstrap track: measures the hosted runner's own variance, not kno's performance; no figure here is citable",
+  "dry_run": false,
+  "partial": false,
+  "budget_aborted": false,
+  "budget_usd": 0,
+  "spent_usd": 0,
+  "harness_version": "0.1.0-bootstrap",
+  "matrix_sha256": "a890975b599544b140b7899a4ccd49f6c502f897cd4f064b01da49c4c3b12b7c",
+  "started_at": "2026-12-17T09:55:24.422401125Z",
+  "finished_at": "2026-12-17T09:55:25.132695589Z",
+  "kno": {
+    "version": "v0.1.2",
+    "version_output": "kno version 0.1.2 (3bafe133cbd0dc48961099691fd9706b402d5336, 2026-08-31T17:46:14Z)",
+    "archive": "dist/kno_0.1.2_linux_amd64.tar.gz",
+    "archive_sha256": "c2c72ba6a11b2ec91cf10c23b250ec6b609e1d7b474b6e95e3733a24a5ca00b7",
+    "checksums_verified": true,
+    "checksum_source": "dist/checksums.txt (kno_0.1.2_linux_amd64.tar.gz)"
+  },
+  "machine": {
+    "machine_id": "206f9eb7bd8255e5",
+    "runner": "github-hosted:ubuntu-latest",
+    "os": "linux",
+    "arch": "amd64",
+    "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+    "cpu_cores": 4,
+    "mem_total_bytes": 16759431168,
+    "kernel": "Linux 7.0.0-1020-azure",
+    "citable": false
+  },
+  "repetitions": [
+    {
+      "config_id": "base",
+      "axis": "base",
+      "rep": 0,
+      "warmup": true,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.423310867Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.160761,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "base",
+      "axis": "base",
+      "rep": 1,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.423602904Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.181632,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "base",
+      "axis": "base",
+      "rep": 2,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.423905647Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.158568,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "base",
+      "axis": "base",
+      "rep": 3,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.424172297Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.160009,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "base",
+      "axis": "base",
+      "rep": 4,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.42444862Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.163275,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "base",
+      "axis": "base",
+      "rep": 5,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.424720768Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.171737,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "base",
+      "axis": "base",
+      "rep": 6,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.424994838Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.163234,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "base",
+      "axis": "base",
+      "rep": 7,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.425277421Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.157636,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "n-10",
+      "axis": "assets",
+      "rep": 0,
+      "warmup": true,
+      "assets": 10,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.427370771Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.156645,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "n-10",
+      "axis": "assets",
+      "rep": 1,
+      "warmup": false,
+      "assets": 10,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.427647105Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.164737,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "n-10",
+      "axis": "assets",
+      "rep": 2,
+      "warmup": false,
+      "assets": 10,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.42791118Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.134732,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "n-10",
+      "axis": "assets",
+      "rep": 3,
+      "warmup": false,
+      "assets": 10,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.428139622Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.131187,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "n-10",
+      "axis": "assets",
+      "rep": 4,
+      "warmup": false,
+      "assets": 10,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.428362786Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.135964,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "n-10",
+      "axis": "assets",
+      "rep": 5,
+      "warmup": false,
+      "assets": 10,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.42859239Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.1409,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "n-10",
+      "axis": "assets",
+      "rep": 6,
+      "warmup": false,
+      "assets": 10,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.428844747Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.150555,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "n-10",
+      "axis": "assets",
+      "rep": 7,
+      "warmup": false,
+      "assets": 10,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.429092869Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15810654208
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.134501,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "n-1000",
+      "axis": "assets",
+      "rep": 0,
+      "warmup": true,
+      "assets": 1000,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.432102895Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808544768
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808544768
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.157937,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "n-1000",
+      "axis": "assets",
+      "rep": 1,
+      "warmup": false,
+      "assets": 1000,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.432380181Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808544768
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808544768
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.138778,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "n-1000",
+      "axis": "assets",
+      "rep": 2,
+      "warmup": false,
+      "assets": 1000,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.432620991Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808544768
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808315392
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.142063,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "n-1000",
+      "axis": "assets",
+      "rep": 3,
+      "warmup": false,
+      "assets": 1000,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.432889603Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808315392
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808315392
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.132409,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "n-1000",
+      "axis": "assets",
+      "rep": 4,
+      "warmup": false,
+      "assets": 1000,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.433113318Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808315392
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808315392
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.13372,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "n-1000",
+      "axis": "assets",
+      "rep": 5,
+      "warmup": false,
+      "assets": 1000,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.433345035Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808315392
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808102400
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.137325,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "n-1000",
+      "axis": "assets",
+      "rep": 6,
+      "warmup": false,
+      "assets": 1000,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.433582401Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808102400
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808102400
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.136795,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "n-1000",
+      "axis": "assets",
+      "rep": 7,
+      "warmup": false,
+      "assets": 1000,
+      "cases": 500,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.4338091Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808102400
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808102400
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.137326,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "m-50",
+      "axis": "cases",
+      "rep": 0,
+      "warmup": true,
+      "assets": 100,
+      "cases": 50,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.434419354Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808077824
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808077824
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.147621,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "m-50",
+      "axis": "cases",
+      "rep": 1,
+      "warmup": false,
+      "assets": 100,
+      "cases": 50,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.434669148Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808077824
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808077824
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.300079,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "m-50",
+      "axis": "cases",
+      "rep": 2,
+      "warmup": false,
+      "assets": 100,
+      "cases": 50,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.435165691Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808077824
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808077824
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.159218,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "m-50",
+      "axis": "cases",
+      "rep": 3,
+      "warmup": false,
+      "assets": 100,
+      "cases": 50,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.435427142Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808077824
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808077824
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.143124,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "m-50",
+      "axis": "cases",
+      "rep": 4,
+      "warmup": false,
+      "assets": 100,
+      "cases": 50,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.435664277Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808077824
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808077824
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.155142,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "m-50",
+      "axis": "cases",
+      "rep": 5,
+      "warmup": false,
+      "assets": 100,
+      "cases": 50,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.435911928Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808077824
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808077824
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.141572,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "m-50",
+      "axis": "cases",
+      "rep": 6,
+      "warmup": false,
+      "assets": 100,
+      "cases": 50,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.436148422Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808077824
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808077824
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.150796,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "m-50",
+      "axis": "cases",
+      "rep": 7,
+      "warmup": false,
+      "assets": 100,
+      "cases": 50,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.436409573Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808077824
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808077824
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.152588,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "m-5000",
+      "axis": "cases",
+      "rep": 0,
+      "warmup": true,
+      "assets": 100,
+      "cases": 5000,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.440750943Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808270336
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808221184
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.183585,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "m-5000",
+      "axis": "cases",
+      "rep": 1,
+      "warmup": false,
+      "assets": 100,
+      "cases": 5000,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.441066566Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808221184
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808221184
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.165398,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "m-5000",
+      "axis": "cases",
+      "rep": 2,
+      "warmup": false,
+      "assets": 100,
+      "cases": 5000,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.441367115Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808221184
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808221184
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.150416,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "m-5000",
+      "axis": "cases",
+      "rep": 3,
+      "warmup": false,
+      "assets": 100,
+      "cases": 5000,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.441624551Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808221184
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808221184
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.154822,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "m-5000",
+      "axis": "cases",
+      "rep": 4,
+      "warmup": false,
+      "assets": 100,
+      "cases": 5000,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.441910819Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808221184
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808221184
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.152779,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "m-5000",
+      "axis": "cases",
+      "rep": 5,
+      "warmup": false,
+      "assets": 100,
+      "cases": 5000,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.442179321Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15808221184
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15807795200
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.15406,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "m-5000",
+      "axis": "cases",
+      "rep": 6,
+      "warmup": false,
+      "assets": 100,
+      "cases": 5000,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.442442856Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15807795200
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15807795200
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.139539,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "m-5000",
+      "axis": "cases",
+      "rep": 7,
+      "warmup": false,
+      "assets": 100,
+      "cases": 5000,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.442691708Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15807795200
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15807795200
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.175483,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "c-1",
+      "axis": "concurrency",
+      "rep": 0,
+      "warmup": true,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 1,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.444300958Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15806001152
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15806001152
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.145999,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "c-1",
+      "axis": "concurrency",
+      "rep": 1,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 1,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.444549109Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15806001152
+      },
+      "host_after": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15806001152
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.132899,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "c-1",
+      "axis": "concurrency",
+      "rep": 2,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 1,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.444767526Z",
+      "host_before": {
+        "load_avg_1": 1.8,
+        "free_mem_bytes": 15806001152
+      },
+      "host_after": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15806001152
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.150425,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "c-1",
+      "axis": "concurrency",
+      "rep": 3,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 1,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.445003029Z",
+      "host_before": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15806001152
+      },
+      "host_after": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15806001152
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.131977,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "c-1",
+      "axis": "concurrency",
+      "rep": 4,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 1,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.445218482Z",
+      "host_before": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15806001152
+      },
+      "host_after": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15806001152
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.133059,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "c-1",
+      "axis": "concurrency",
+      "rep": 5,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 1,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.445440744Z",
+      "host_before": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15806001152
+      },
+      "host_after": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15806001152
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.132689,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "c-1",
+      "axis": "concurrency",
+      "rep": 6,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 1,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.445659822Z",
+      "host_before": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15806001152
+      },
+      "host_after": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15806136320
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.14678,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "c-1",
+      "axis": "concurrency",
+      "rep": 7,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 1,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.445892381Z",
+      "host_before": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15806136320
+      },
+      "host_after": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15806136320
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.134721,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "c-64",
+      "axis": "concurrency",
+      "rep": 0,
+      "warmup": true,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 64,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.447355611Z",
+      "host_before": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15806136320
+      },
+      "host_after": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15806136320
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.156044,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "c-64",
+      "axis": "concurrency",
+      "rep": 1,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 64,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.447614819Z",
+      "host_before": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15806136320
+      },
+      "host_after": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15806136320
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.189484,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "c-64",
+      "axis": "concurrency",
+      "rep": 2,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 64,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.447931223Z",
+      "host_before": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15806136320
+      },
+      "host_after": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15805935616
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.151416,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "c-64",
+      "axis": "concurrency",
+      "rep": 3,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 64,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.448183371Z",
+      "host_before": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15805935616
+      },
+      "host_after": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15805935616
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.151266,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "c-64",
+      "axis": "concurrency",
+      "rep": 4,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 64,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.448441287Z",
+      "host_before": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15805935616
+      },
+      "host_after": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15805722624
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.178548,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "c-64",
+      "axis": "concurrency",
+      "rep": 5,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 64,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.44873057Z",
+      "host_before": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15805722624
+      },
+      "host_after": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15805722624
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.196664,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "c-64",
+      "axis": "concurrency",
+      "rep": 6,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 64,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.449036097Z",
+      "host_before": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15805722624
+      },
+      "host_after": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15805722624
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.152769,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "c-64",
+      "axis": "concurrency",
+      "rep": 7,
+      "warmup": false,
+      "assets": 100,
+      "cases": 500,
+      "concurrency": 64,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:24.44929187Z",
+      "host_before": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15805722624
+      },
+      "host_after": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15805722624
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.149574,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "mem-1m",
+      "axis": "memory",
+      "rep": 0,
+      "warmup": false,
+      "assets": 1,
+      "cases": 1000000,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:25.126249278Z",
+      "host_before": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15804035072
+      },
+      "host_after": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15804035072
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.203064,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "mem-1m",
+      "axis": "memory",
+      "rep": 1,
+      "warmup": false,
+      "assets": 1,
+      "cases": 1000000,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:25.126593743Z",
+      "host_before": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15804035072
+      },
+      "host_after": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15804035072
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.151367,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    },
+    {
+      "config_id": "mem-1m",
+      "axis": "memory",
+      "rep": 2,
+      "warmup": false,
+      "assets": 1,
+      "cases": 1000000,
+      "concurrency": 8,
+      "agent": "fake:",
+      "started_at": "2026-12-17T09:55:25.12685218Z",
+      "host_before": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15804035072
+      },
+      "host_after": {
+        "load_avg_1": 2.06,
+        "free_mem_bytes": 15804035072
+      },
+      "stages": [
+        {
+          "stage": "baseline",
+          "wall_ms": 0.199128,
+          "peak_rss_bytes": 0,
+          "exit_code": 0,
+          "spend_usd": null,
+          "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+        }
+      ],
+      "error": "exec dist/kno: fork/exec dist/kno: no such file or directory"
+    }
+  ]
+}
